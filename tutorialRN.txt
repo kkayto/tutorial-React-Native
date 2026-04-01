@@ -1,0 +1,11 @@
+
+Set-ExecutionPolicy RemoteSigned
+
+vscode
+npx create-expo-app@latest --template
+
+npm run start
+
+ctrl+c para sair
+
+npx expo install react-native-web react-dom @expo/metro-runtime
